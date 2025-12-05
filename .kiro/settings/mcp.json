@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "brave-search": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-brave-search"],
+      "env": {
+        "BRAVE_API_KEY": "BSAJGxYMnDV9apdVAD_RVfqHot-7rl0"
+      },
+      "disabled": false,
+      "autoApprove": ["brave_web_search"],
+      "disabledTools": [],
+      "description": "Real-time web search for dynamic recommendations"
+    },
+    "fetch": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-fetch"],
+      "disabled": false,
+      "autoApprove": ["fetch"],
+      "disabledTools": [],
+      "description": "Fetch web content for recommendations"
+    }
+  }
+}
